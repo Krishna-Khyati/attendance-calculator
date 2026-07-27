@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>  
+    <div class="main-container"> 
+    <div class="left-side">
+        <img src="https://img.freepik.com/premium-vector/woman-organizing-schedule-large-calendar-planning-events-deadlines_126712-19481.jpg?w=2000" alt="Attendance illustration" width="300px" height="300px"> 
+        <br><br>
+       <h2><label for="welcome"><i class="fas fa-handshake"></i> Welcome to the Attendance Calculator!!</label></h2>
+    </div>
+        <div class="right-side">
+    <div class="heading"> <h1><label for="Calculator"><i class="fas fa-calculator"></i>Attendance<span> Calculator</span></label></h1>
+    <p>Calculate your attendance percentage easily.</p>
+    </div>
+    <br>
+    <div class="input-container">
+    <h3><label for=" Enter student name"> <i class="fas fa-user"></i> Name of the student:</label>
+    <input type="text" id="studentName" placeholder="Enter student name"></h3>
+    <h3><label for="totalClasses"> <i class="fas fa-calendar-alt"></i> Total classes held:</label>
+    <input type="number" id="totalClasses" placeholder="Enter total classes held"></h3>
+    <h3><label for="classesAttended"> <i class="fas fa-user-graduate"></i> Classes attended:</label>
+    <input type="number" id="classesAttended" placeholder="Enter number of classes attended"></h3>
+    <br></div>
+    <button id="calculateBtn">Calculate Attendance</button>
+    <button id="resetBtn">Reset</button>
+    <br><br><br>
+    <label for="result"> <i class="fas fa-chart-bar"></i> Your attendance percentage will be displayed here.</label>
+    </div> </div>
+    <script src="script.js"></script>
+</body>
+</html>
